@@ -15,7 +15,7 @@ import {
 
 const navItems = [
   { label: "Dashboard", href: "/", icon: LayoutDashboard },
-  { label: "Campaigns", href: "/campaigns/new", icon: Megaphone },
+  { label: "Campaigns", href: "/campaigns", icon: Megaphone },
   { label: "Research", href: "/research", icon: Search },
   { label: "Creative Briefs", href: "/briefs", icon: FileText },
   { label: "Assets Library", href: "/assets", icon: Image },
@@ -44,7 +44,9 @@ export function Sidebar() {
       <nav className="flex-1 px-3 py-4 space-y-0.5">
         {navItems.map((item) => {
           const Icon = item.icon;
-          const active = pathname === item.href || (item.href !== "/" && pathname.startsWith(item.href.split("/")[1] ? `/${item.href.split("/")[1]}` : item.href));
+          const active =
+            pathname === item.href ||
+            (item.href !== "/" && pathname.startsWith(item.href));
           return (
             <Link
               key={item.href}

@@ -76,6 +76,12 @@ export default function CampaignBuilder() {
           </div>
         </div>
 
+        {/* Naming convention note */}
+        <div className="bg-gray-50 border border-gray-200 rounded-lg px-4 py-3 text-xs text-gray-500">
+          <span className="font-semibold text-gray-700">Naming convention:</span>{" "}
+          <span className="font-mono">{"{Platform}_{Objective}_{Product}_{Market}_{Audience}_{Date}_{Version}"}</span>
+        </div>
+
         {/* Meta Section */}
         <div className="bg-white border border-gray-200 rounded-xl overflow-hidden">
           <div className="px-6 py-4 border-b border-gray-100 flex items-center gap-3 bg-indigo-50">
@@ -135,6 +141,19 @@ export default function CampaignBuilder() {
                 ))}
               </div>
             </div>
+          </div>
+        </div>
+        {/* Governance notice */}
+        <div className="bg-amber-50 border border-amber-200 rounded-xl p-4 flex items-start gap-3">
+          <div className="w-8 h-8 bg-amber-400 rounded-lg flex items-center justify-center flex-shrink-0">
+            <span className="text-white text-sm font-bold">!</span>
+          </div>
+          <div>
+            <div className="text-sm font-semibold text-amber-800">All campaigns created PAUSED</div>
+            <p className="text-xs text-amber-700 mt-0.5">
+              No ad will go live until Gate 04 (Senior + Finance) approval is recorded. Every mutate operation is
+              logged to the governance trail with approver, timestamp, and reason.
+            </p>
           </div>
         </div>
       </div>
